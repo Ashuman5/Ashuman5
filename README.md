@@ -1,6 +1,6 @@
 # Hi, I'm Ashutosh Tiwari 👋
 
-### BCA Student | Aspiring Software Developer | Web Development & Python
+### MCA Student | Software Developer | Web Development & Python
 
 I enjoy turning ideas into practical applications and learning by building. I work with **HTML, CSS, JavaScript and Python**, and I'm strengthening my problem-solving and software development skills through hands-on projects.
 
@@ -12,7 +12,7 @@ I enjoy turning ideas into practical applications and learning by building. I wo
 
 ## 👨‍💻 About Me
 
-- 🎓 BCA student focused on building a career in software development.
+- 🎓 MCA student focused on building a career in software development.
 - 🌱 Currently improving my JavaScript, Python and practical development skills.
 - 🧩 Interested in web development, Python automation and data science.
 - 🛠️ I learn by building projects, experimenting and improving existing code.
